@@ -1,0 +1,19 @@
+---
+title: Courses in my masters degree
+tags:
+  - "#college"
+  - "#professional"
+  - "#me"
+---
+
+- FUNDAMENTALS OF BUS PROGGRAMMING (ISTM 601)
+    - learned python 
+- BUSINESS DATABASE SYSTEM (ISTM 615)
+- NETWORK & CLOUD INFRASTRUCTURE (ISTM 610)
+- ADV DATA MANAGEMENT (ISTM 622)
+- DATA WAREHOUSING (ISTM 637)
+- DATA ANALYTICS PLATFORMS (ISTM 682)
+- BUSINESS DATA MINING (ISTM 650)
+	- R
+- MIS PROJECT MANAGEMENT AND IMPLEMENTATION (ISTM 630)
+[home](/benicerxd.github.io/README.md)

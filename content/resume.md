@@ -1,11 +1,11 @@
 
 # PROFESSIONAL 
-- RS AMERICAS
-
+- business process analyst 
+	- current
 
 # ACADEMIC
 - MASTERS DEGREE (IN PROGRESS)
-		 [[COURSES IN MY MASTERS DEGREE]]
+	- [[course in my masters degree]]
 - BACHLORS DEGREE 
 
 # SKILLS
