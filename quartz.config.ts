@@ -23,9 +23,9 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Quintessential",//Gaegu - philospher Nd gaegu 
-        body: "Solitreo",//barlow, josefin sans 
-        code: "IBM Plex Mono",
+        header: "Petit Formal Script",//Gaegu - philospher Nd gaegu 
+        body: "Patrick Hand",//barlow, josefin sans 
+        code: "Kode Mono",
       },
       colors: {
         lightMode: {
@@ -40,15 +40,15 @@ const config: QuartzConfig = {
           textHighlight: "#fff23688",
         },
         darkMode: {
-          light: "#001219",
-          lightgray: "#005f73",
-          gray: "#0a9396",
-          darkgray: "#94d2bd",
-          dark: "#e9d8a6",
-          secondary: "#ee9b00",
-          tertiary: "#ca6702",
+          light: "#797d62",
+          lightgray: "#9b9b7a",
+          gray: "#d9ae94",
+          darkgray: "#e5c59e",
+          dark: "#f1dca7",
+          secondary: "#d9ae94",
+          tertiary: "#ffdc74",
           highlight: "rgba(143, 96, 82, 0.15)",
-          textHighlight: "#ae2012",
+          textHighlight: "#ffb3c1",
         },
       },
     },
