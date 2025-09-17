@@ -1,6 +1,6 @@
 ---
 title: books
 tags:
-  - me
+  - "#personal"
 ---
 - dev - maybe for good books? 

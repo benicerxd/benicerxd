@@ -1,7 +1,7 @@
 ---
 tags:
-  - "#me"
   - "#quartz"
+  - "#personal"
 ---
 - to sync changes with 
 	- open up node.js command prompt

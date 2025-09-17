@@ -3,7 +3,7 @@ title: Courses in my masters degree
 tags:
   - "#college"
   - "#professional"
-  - "#me"
+  - "#personal"
 ---
 
 - FUNDAMENTALS OF BUS PROGGRAMMING (ISTM 601)

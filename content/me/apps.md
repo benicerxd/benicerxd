@@ -1,7 +1,7 @@
 ---
 title: apps
 tags:
-  - me
+  - "#personal"
 ---
 
 - google play
