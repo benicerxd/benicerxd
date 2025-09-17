@@ -5,7 +5,7 @@ tags:
 ---
 - to sync changes with 
 	- open up node.js command prompt
-	- `cd` to my website location
+	- `cd` to my website location - my-notes 
 		- `npx quartz sync` 
 	- to see changes locally 
 		- `npx quartz build --serve` 
