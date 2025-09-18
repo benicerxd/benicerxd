@@ -29,27 +29,29 @@ const config: QuartzConfig = {
       },
       colors: {
         lightMode: {
-          light: "#A0C565",
-          lightgray: "#6B893C",
-          gray: "#354D12",
-          darkgray: "#C94D70",
-          dark: "#E07C99",
-          secondary: "#F6ABC2",
-          tertiary: "#FFE7E9",
-          highlight: "#6B893C",
-          textHighlight: "#354D12",
+          light: "#D8C99B",       // soft neutral
+          lightgray: "#D8B06C",   // warm beige
+          gray: "#BE776B",        // muted rose
+          darkgray: "#A4243B",    // deep red
+          dark: "#273E47",        // contrast dark
+          secondary: "#D8973C",   // accent gold
+          tertiary: "#CB7D36",    // accent orange
+          highlight: "#BD632F",   // highlight burnt orange
+          textHighlight: "#72513B", // earthy brown
         },
+
         darkMode: {
-          light: "#A0C565",
-          lightgray: "#6B893C",
-          gray: "#354D12",
-          darkgray: "#C94D70",
-          dark: "#E07C99",
-          secondary: "#F6ABC2",
-          tertiary: "#FFE7E9",
-          highlight: "#6B893C",
-          textHighlight: "#354D12",
+          light: "#BE776B",       // softer base in dark
+          lightgray: "#D8C99B",   // warm neutral
+          gray: "#72513B",        // muted brown
+          darkgray: "#273E47",    // dark teal base
+          dark: "#A4243B",        // bold dark red
+          secondary: "#D8973C",   // accent gold
+          tertiary: "#CB7D36",    // accent orange
+          highlight: "#BD632F",   // burnt orange
+          textHighlight: "#D8B06C", // sandy highlight
         },
+
       },
     },
   },
