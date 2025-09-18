@@ -7,3 +7,4 @@ tags:
 ---
 
 - will start this one day 
+- r analysis, powerbi dashboard
